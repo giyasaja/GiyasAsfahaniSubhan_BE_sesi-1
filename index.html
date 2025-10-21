@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bistro BINUS</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <div class="header">
+    <h1>Bistro BINUS</h1>
+    <img src="gambar.png" alt="Logo Bistro BINUS" width="150">
+  </div>
+
+  <hr>
+
+  <div class="menu-makanan">
+    <h2>Menu Makanan Utama</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Menu</th>
+          <th>Harga</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Nasi Campur Anggrek</td>
+          <td>Rp 58.000</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Kwetiau Goreng Syahdan</td>
+          <td>Rp 52.000</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Ayam Penyet Khas Kampus</td>
+          <td>Rp 42.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="menu-minuman">
+    <h2>Menu Minuman Utama</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Menu</th>
+          <th>Harga</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Espresso Segar</td>
+          <td>Rp 25.000</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Kopi Karamel Manis</td>
+          <td>Rp 35.000</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Mocha Susu Cokelat</td>
+          <td>Rp 40.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <hr>
+
+  <div class="order-form-container">
+    <h2>Formulir Pemesanan</h2>
+    <form action="/proses-pemesanan" method="POST">
+      <label for="nama">Nama Lengkap</label><br>
+      <input type="text" name="nama" id="nama" placeholder="Masukkan nama Anda" required>
+      <br><br>
+
+      <label for="email">Email</label><br>
+      <input type="email" name="email" id="email" placeholder="Masukkan email Anda" required>
+      <br><br>
+
+      <label for="catatan">Catatan Pesanan</label><br>
+      <textarea name="catatan" id="catatan" rows="4" cols="50" placeholder="Masukkan catatan pesanan Anda" required></textarea>
+      <br><br>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+<div class="footer">
+  <hr>
+  <p>&copy; 2025 Bistro BINUS. All rights reserved.</p>
+</div>
+
+</body>
+</html>
